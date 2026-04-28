@@ -160,7 +160,7 @@ nav {
     overflow: hidden;
     box-shadow: 0 8px 16px rgba(0,0,0,0.16);
     margin-bottom: 28px;
-    animation: animate-profile-picture 800ms 200ms backwards
+    animation: animate-profile-picture 800ms 200ms backwards;
 }
 
 @keyframes animate-profile-picture {
@@ -314,8 +314,8 @@ nav {
 }
 
 .project__img {
-    width: 100%
-    transition; all :500ms ease;
+    width: 100%;
+    transition: all 500ms ease;
 }
 .project__wrapper {
     display: flex;
